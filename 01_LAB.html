@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My First Web Page</title>
+</head>
+<body>
+  <ul type="disc"> <!-- Unordered List -->
+    <li>List Item 3</li>
+  </ul>
+
+  <ol type="I"> <!-- Ordered List -->
+    <li>List Item 1</li>
+    <li>
+      <ol type="i"> <!-- Nested Ordered List -->
+        <li>Nested List Item 1</li>
+        <li>Nested List Item 2</li>
+      </ol>
+    </li>
+    <li>
+      <a href="https://www.google.com" target="_blank">
+        Click me!
+      </a>
+    </li>
+  </ol>
+
+  <!-- Layout -->
+  <div style="background-color: lightgray; padding:10px;">
+    <p>This is a div element with a light gray background.</p>
+  </div>
+
+  <br>
+
+  <table border="1" style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <th style="font-weight: normal; padding: 4px;">Header 1</th>
+      <th colspan="2" style="font-weight: normal; padding: 4px;">Header 2</th>
+    </tr>
+    <tr>
+      <td rowspan="3" style="padding: 4px; vertical-align: middle;">Data 1</td>
+      <td style="padding: 4px;">Data 2</td>
+      <td style="padding: 4px;">Data 3</td>
+    </tr>
+    <tr>
+      <td style="padding: 4px;">Data 2</td>
+      <td style="padding: 4px;">Data 3</td>
+    </tr>
+    <tr>
+      <td style="padding: 4px;">Data 2</td>
+      <td style="padding: 4px;">Data 3</td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <form action="#">
+    <div>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Please enter your name" required><br><br>
+    </div>
+    <div>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Please enter your email" required><br><br>
+    </div>
+    <div>
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" placeholder="Please enter your password" required><br><br>
+    </div>
+    <div>
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" placeholder="Please enter your age" required><br><br>
+    </div>
+    <div>
+      <label for="favColor">Favorite Color:</label>
+      <select id="favColor" name="favColor" required>
+        <option value="" disabled selected>Select a color</option>
+        <option value="yellow">Yellow</option>
+      </select>
+    </div>
+    <div>
+      <label for="gender">Gender:</label>
+      <input type="radio" id="male" name="gender" value="male" required>
+      <label for="male">male</label>
+      <input type="radio" id="female" name="gender" value="female" required>
+      <label for="female">female</label>
+    </div>
+    <div>
+      <label for="single">Status:</label>
+      <input type="checkbox" id="single" name="status" value="single">
+      <label for="single">single</label>
+    </div>
+    <input type="submit" value="Submit">
+  </form>
+  <br />
+  <br />
+  <br />
+  <br />
+  <br />
+  <br />
+</body>
+</html>

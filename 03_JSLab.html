@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Page</title>
+    <script src="04_JSLab.js" defer></script>
+    <script type="text/javascript">
+      console.log("Hello, World!");
+
+      // ตัวอย่างโครงส่วนที่ถูกซ่อน/พับไว้
+      let x = 5;
+      let y = 10;
+      if (x > y) {
+        alert("x is greater than y");
+      } else {
+        alert("x is not greater than y");
+      }
+
+      function performOperation() {
+        const num1 = parseFloat(document.getElementById("operand1").value);
+        const num2 = parseFloat(document.getElementById("operand2").value);
+        const op = document.getElementById("operation").value;
+
+        if (isNaN(num1) || isNaN(num2)) {
+          alert("กรุณากรอกตัวเลขให้ครบทั้งสองช่อง");
+          return;
+        }
+
+        let result;
+        if (op === "add") result = num1 + num2;
+        else if (op === "subtract") result = num1 - num2;
+        else if (op === "multiply") result = num1 * num2;
+        else if (op === "divide") {
+          if (num2 === 0) {
+            alert("หารด้วยศูนย์ไม่ได้");
+            return;
+          }
+          result = num1 / num2;
+        }
+
+        alert("ผลลัพธ์: " + result);
+      }
+    </script>
+  </head>
+  <body>
+    <h1>Welcome to My Web Page</h1>
+    <p>This is a paragraph.</p>
+
+    <input type="number" id="operand1" placeholder="Enter first number">
+    &nbsp;
+    <select id="operation">
+      <option value="add">+</option>
+      <option value="subtract">-</option>
+      <option value="multiply">*</option>
+      <option value="divide">/</option>
+    </select>
+    &nbsp;
+    <input type="number" id="operand2" placeholder="Enter second number">
+    <button onclick="performOperation()">Calculate</button>
+  </body>
+</html>
