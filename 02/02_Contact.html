@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Nattawadee Taewong</title>
+    <link rel="stylesheet" href="03_Style.css">
+</head>
+<body>
+
+<header>
+    <h2 class="logo">MY PORTFOLIO 💜</h2>
+
+    <nav>
+        <a href="01_Profile.html">หน้าแรก</a>
+        <a href="01_Profile.html#about">เกี่ยวกับฉัน</a>
+        <a href="01_Profile.html#skills">ทักษะ</a>
+        <a href="02_Contact.html">ติดต่อ</a>
+    </nav>
+
+    <button id="themeToggle" class="theme-btn">🌙</button>
+</header>
+
+<main>
+    <section class="section contact-section">
+
+        <p class="tag">GET IN TOUCH</p>
+        <h1>ติดต่อ<span>ฉัน</span> 💌</h1>
+
+        <p class="contact-description">
+            หากมีข้อสงสัยหรือต้องการติดต่อ
+            สามารถกรอกแบบฟอร์มด้านล่างได้เลยค่ะ
+        </p>
+
+        <div class="contact-info">
+            <p>👩🏻 ชื่อ: Nattawadee Taewong (ลูกปลา)</p>
+            <p>✉️ Email: lookpoopink@gmail.com</p>
+            <p>📍 จังหวัด: สระบุรี</p>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+
+            <label for="name">Name / ชื่อ-นามสกุล *</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="กรุณากรอกชื่อของคุณ"
+                required
+            >
+
+            <label for="email">Email / อีเมล *</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="example@email.com"
+                required
+            >
+
+            <label for="topic">Topic / หัวข้อ *</label>
+            <select id="topic" required>
+                <option value="">-- กรุณาเลือกหัวข้อ --</option>
+                <option value="สอบถามข้อมูล">สอบถามข้อมูล</option>
+                <option value="โปรเจกต์เว็บไซต์">โปรเจกต์เว็บไซต์</option>
+                <option value="ร่วมงาน">ร่วมงาน</option>
+                <option value="อื่น ๆ">อื่น ๆ</option>
+            </select>
+
+            <label for="message">
+                Message / ข้อความ *
+                (<span id="count">0</span> / 200)
+            </label>
+
+            <textarea
+                id="message"
+                maxlength="200"
+                placeholder="พิมพ์ข้อความของคุณ..."
+                required
+            ></textarea>
+
+            <div class="form-buttons">
+                <button type="submit" class="btn">
+                    Send Message 💌
+                </button>
+
+                <button type="reset" class="reset-btn">
+                    Reset
+                </button>
+            </div>
+
+            <p class="form-note">
+                * กรุณากรอกข้อมูลให้ครบทุกช่อง
+            </p>
+
+        </form>
+
+        <a href="01_Profile.html" class="back-link">
+            ← กลับไปหน้าโปรไฟล์
+        </a>
+
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Nattawadee Taewong | Made with 💜</p>
+</footer>
+
+<script src="05_Contact.js"></script>
+</body>
+</html>
